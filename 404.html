@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Redirecting to Ian Marcus Q. Breganza's portfolio</title>
+  <script>
+    // GitHub Pages shows this page for any address on ianbreganza.github.io
+    // that doesn't exist. Links to the portfolio sometimes arrive with the
+    // wrong capitals or an underscore (Facebook, for one, can lowercase them),
+    // so send every visitor to the real address, keeping the rest of the path,
+    // any ?query and any #section.
+    (function () {
+      var home = 'https://ianbreganza.github.io/Breganza-Portfolio/';
+      var path = decodeURIComponent(location.pathname);
+      // /breganza-portfolio, /Breganza_Portfolio, /BREGANZA PORTFOLIO/js/app.js, ...
+      var match = path.match(/^\/breganza[-_ ]?portfolio(?:\/(.*))?$/i);
+      var rest = match && match[1] ? match[1] : '';
+      location.replace(home + rest + location.search + location.hash);
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://ianbreganza.github.io/Breganza-Portfolio/" />
+  </noscript>
+</head>
+<body style="background:#0d1117;color:#e2e8f0;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0">
+  <p>Taking you to <a href="https://ianbreganza.github.io/Breganza-Portfolio/" style="color:#4ade80">Ian Marcus Q. Breganza's portfolio</a>…</p>
+</body>
+</html>
